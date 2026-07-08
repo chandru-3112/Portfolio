@@ -57,7 +57,7 @@ function About() {
                         <a href="#contact" className="btn-primary">
                             Hire Me →
                         </a>
-                        <a href="public/Chandru K.pdf" download className="btn-secondary">
+                        <a href="Chandru K.pdf" download className="btn-secondary">
                             Download Resume ↓
                         </a>
                     </div>
