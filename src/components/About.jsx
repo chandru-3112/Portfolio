@@ -1,4 +1,5 @@
 import "../styles/about.css";
+import profileImg from "../assets/ProfileImg.png";
 
 function About() {
     const facts = [
@@ -16,10 +17,7 @@ function About() {
                 <div className="about-image-wrap">
                     <div className="about-image-bg" />
                     <div className="about-image">
-                        <img
-                            src="src\assets\dba917aa-c06e-45dc-bb24-e50606cade95.png"
-                            alt="Profile"
-                        />
+                        <img src={profileImg} alt="Profile" />
                     </div>
                 </div>
                 <div className="about-info">
@@ -59,7 +57,7 @@ function About() {
                         <a href="#contact" className="btn-primary">
                             Hire Me →
                         </a>
-                        <a href="public\Chandru K.pdf" download className="btn-secondary">
+                        <a href="public/Chandru K.pdf" download className="btn-secondary">
                             Download Resume ↓
                         </a>
                     </div>
