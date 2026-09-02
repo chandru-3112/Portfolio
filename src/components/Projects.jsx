@@ -29,6 +29,15 @@ const projects = [
     github: "https://github.com/chandru-3112/Weather-App",
     category: "Frontend",
   },
+  {
+    id: 4,
+    title: "Faundz App",
+    desc: "Full-stack web application built using MERN Stack. Includes user authentication, API integration, responsive UI, and database management.",
+    image: "https://images.unsplash.com/photo-1764231467852-b609a742e082?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8bG9hbiUyMGFwcGxpY2F0aW9ufGVufDB8fDB8fHww",
+    tags: ["React", "Node.js", "Express", "MongoDB"],
+    github: "https://github.com/chandru-3112/faundz-app",
+    category: "Full Stack",
+},
 ];
 
 const filters = ["All", "Frontend", "Full Stack"];
